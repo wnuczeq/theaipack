@@ -1,0 +1,16 @@
+{
+  "name": "visualplus-skills",
+  "owner": {
+    "name": "Unslop + Visualplus maintainers"
+  },
+  "metadata": {
+    "description": "Design and motion skills for polishing existing interfaces."
+  },
+  "plugins": [
+    {
+      "name": "unslop-visualplus",
+      "source": "./plugins/unslop-visualplus",
+      "description": "Unslop for UI cleanup and Visualplus for gradients, motion, and control states."
+    }
+  ]
+}

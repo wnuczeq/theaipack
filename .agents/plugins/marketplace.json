@@ -1,0 +1,20 @@
+{
+  "name": "visualplus-skills",
+  "interface": {
+    "displayName": "Visualplus Skills"
+  },
+  "plugins": [
+    {
+      "name": "unslop-visualplus",
+      "source": {
+        "source": "local",
+        "path": "./plugins/unslop-visualplus"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    }
+  ]
+}

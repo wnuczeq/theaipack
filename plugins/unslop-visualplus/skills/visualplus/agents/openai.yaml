@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visualplus"
+  short_description: "Layered gradients and animated control states"
+  default_prompt: "$unslop-visualplus:unslop $unslop-visualplus:visualplus Polish this interface with layered gradients and animate every control, including hover and selection."

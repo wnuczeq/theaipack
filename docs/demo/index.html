@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="A sample market terminal demonstrating the Unslop and Visualplus design workflow.">
+  <title>TradingHub · Visualplus preview</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="demo.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header shell">
+    <a class="brand control" href="#top">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      TradingHub
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="control" href="#terminal" data-open-panel="markets">Markets</a>
+      <a class="control" href="#terminal" data-open-panel="watchlist">Watchlist</a>
+      <a class="control" href="#terminal" data-open-panel="alerts">Alerts</a>
+    </nav>
+    <a class="control button header-action" href="#terminal" data-open-panel="chart">Open chart</a>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <h1 id="hero-title">Market charts<br><span>in one terminal</span></h1>
+        <p>Follow prices, compare ranges, and set price alerts from one workspace.</p>
+        <div class="hero-actions">
+          <a class="control button button-primary" href="#terminal" data-open-panel="chart">
+            Open terminal <span class="arrow" aria-hidden="true"></span>
+          </a>
+          <a class="control button" href="#terminal" data-open-panel="markets">Browse markets</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <canvas id="terrain" width="660" height="358" role="img" aria-label="Sample Bitcoin prices rising across a field of blue digits, with the low, high, and latest price marked."></canvas>
+        <figcaption>BTC/USD <span aria-hidden="true">·</span> Sample data</figcaption>
+      </figure>
+    </section>
+
+    <section class="terminal" id="terminal" aria-label="Market terminal" tabindex="-1">
+      <aside class="terminal-sidebar">
+        <div class="brand local-brand">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          TradingHub
+        </div>
+        <p class="sidebar-label">Workspace</p>
+        <div class="panel-tabs" role="tablist" aria-label="Terminal panels" aria-orientation="vertical" data-highlight-group>
+          <button class="control panel-tab" type="button" role="tab" id="tab-chart" aria-controls="panel-chart" aria-selected="true" data-tab="chart">
+            <span class="tab-icon icon-chart" aria-hidden="true"></span>Chart
+          </button>
+          <button class="control panel-tab" type="button" role="tab" id="tab-markets" aria-controls="panel-markets" aria-selected="false" tabindex="-1" data-tab="markets">
+            <span class="tab-icon icon-markets" aria-hidden="true"></span>Markets
+          </button>
+          <button class="control panel-tab" type="button" role="tab" id="tab-watchlist" aria-controls="panel-watchlist" aria-selected="false" tabindex="-1" data-tab="watchlist">
+            <span class="tab-icon icon-watch" aria-hidden="true">☆</span>Watchlist
+          </button>
+          <button class="control panel-tab" type="button" role="tab" id="tab-alerts" aria-controls="panel-alerts" aria-selected="false" tabindex="-1" data-tab="alerts">
+            <span class="tab-icon icon-alerts" aria-hidden="true"></span>Alerts
+          </button>
+        </div>
+        <p class="sidebar-note"><span aria-hidden="true"></span> Sample market feed</p>
+      </aside>
+
+      <section class="terminal-panel" id="panel-chart" role="tabpanel" aria-labelledby="tab-chart" tabindex="0">
+        <div class="panel-top">
+          <div>
+            <p class="context-label">Spot market</p>
+            <h2 id="instrument-name">Bitcoin <span>/ USD</span></h2>
+            <p class="market-symbol" id="market-symbol">BTC/USD</p>
+          </div>
+          <div class="panel-actions">
+            <button class="control button compact-button" id="watch-toggle" type="button" aria-pressed="true">
+              <span class="watch-icon" aria-hidden="true">☆</span> Watch
+            </button>
+            <button class="control button compact-button" id="new-alert" type="button">New alert</button>
+          </div>
+        </div>
+
+        <div class="market-stats">
+          <div class="stat stat-price">
+            <h3>Last price</h3>
+            <p><strong id="last-price">64,820.40</strong> <span>USD</span></p>
+            <p class="muted-note"><span class="change" id="price-change">+1.24%</span> past 24 hours</p>
+          </div>
+          <div class="stat stat-range">
+            <h3>24-hour range</h3>
+            <div class="range-values"><span id="low-price">$63,764</span><span id="high-price">$65,120</span></div>
+            <div class="range-meter" id="range-meter" aria-hidden="true"></div>
+          </div>
+          <div class="stat stat-volume">
+            <h3>24-hour volume</h3>
+            <p><strong id="volume-value">4,128</strong> <span id="volume-unit">BTC</span></p>
+          </div>
+        </div>
+
+        <section class="price-chart" aria-labelledby="chart-title">
+          <header class="chart-top">
+            <h3 id="chart-title">Price chart</h3>
+            <div class="chart-ranges" role="group" aria-label="Chart time range" data-highlight-group>
+              <button class="control range-button" type="button" data-range="1H" aria-pressed="false" aria-label="One hour">1H</button>
+              <button class="control range-button" type="button" data-range="4H" aria-pressed="false" aria-label="Four hours">4H</button>
+              <button class="control range-button" type="button" data-range="1D" aria-pressed="true" aria-label="One day">1D</button>
+              <button class="control range-button" type="button" data-range="1W" aria-pressed="false" aria-label="One week">1W</button>
+            </div>
+          </header>
+          <canvas id="price-plot" width="960" height="240" role="img" aria-label="Sample Bitcoin prices for the past 24 hours."></canvas>
+          <noscript><p class="muted-note chart-fallback">The interactive chart and the remaining panels require JavaScript.</p></noscript>
+        </section>
+      </section>
+
+      <section class="terminal-panel" id="panel-markets" role="tabpanel" aria-labelledby="tab-markets" tabindex="0" hidden>
+        <p class="context-label">Spot market</p>
+        <h2>Markets</h2>
+        <ul class="market-list" id="market-list" aria-label="Available markets"></ul>
+      </section>
+
+      <section class="terminal-panel" id="panel-watchlist" role="tabpanel" aria-labelledby="tab-watchlist" tabindex="0" hidden>
+        <p class="context-label">Workspace</p>
+        <h2>Watchlist</h2>
+        <p class="empty-state" id="watch-empty" hidden>Open a chart and use Watch to add a market here.</p>
+        <ul class="market-list" id="watch-list" aria-label="Watched markets"></ul>
+      </section>
+
+      <section class="terminal-panel" id="panel-alerts" role="tabpanel" aria-labelledby="tab-alerts" tabindex="0" hidden>
+        <p class="context-label">Workspace</p>
+        <h2>Price alerts</h2>
+        <p class="empty-state">Preview alerts are stored for this session.</p>
+        <form class="alert-form" id="alert-form">
+          <label>Market
+            <select class="field" id="alert-market" name="market">
+              <option value="BTC">BTC/USD</option>
+              <option value="ETH">ETH/USD</option>
+            </select>
+          </label>
+          <label>Target price in USD
+            <input class="field" id="alert-target" name="target" type="number" min="0.01" max="10000000" step="0.01" inputmode="decimal" required>
+          </label>
+          <button class="control button button-primary" type="submit">Add alert</button>
+        </form>
+        <p class="update-status" id="alert-status" role="status"></p>
+        <ul class="market-list" id="alert-list" aria-label="Saved preview alerts"></ul>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <p>TradingHub design demo</p>
+    <a class="control" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>

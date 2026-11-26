@@ -1,0 +1,9 @@
+{
+  "name": "unslop-visualplus",
+  "version": "1.0.0",
+  "description": "Polish an interface with Unslop, then add product-specific gradients and motion with Visualplus.",
+  "author": {
+    "name": "Unslop + Visualplus maintainers"
+  },
+  "license": "CC-BY-4.0"
+}
