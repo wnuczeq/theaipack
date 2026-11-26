@@ -2,7 +2,9 @@
 
 22 English-language skills for Codex and Claude Code. Rewrite a draft with Humanize, test a regression, improve an interface, or check the data behind a chart.
 
-[Install](#install) · [Use the skills](#use-the-skills) · [Skill directory](#skill-directory) · [TradingHub preview](#preview)
+[Install](#install) · [Use the skills](#use-the-skills) · [Skill directory](#skill-directory) · [Previews](#preview)
+
+![TradingHub with a blue glyph chart, graphite surfaces, and an interactive market terminal](docs/previews/tradinghub-desktop.webp)
 
 ## Install
 
@@ -108,9 +110,17 @@ python install-codex.py --project "/path/to/your-project"
 
 ## Preview
 
-Open `docs/demo/index.html` from a local clone or extracted copy to try the offline TradingHub demo. In the sidebar, hover over a peer tab to preview its highlight, move the pointer away to restore the selected tab, then click a tab to change the selection.
+### Humanize
 
-![TradingHub with a blue glyph chart, graphite surfaces, and an interactive market terminal](docs/previews/tradinghub-desktop.webp)
+![Before and after example rewriting a sync notification in natural language](docs/previews/humanize-preview.webp)
+
+### Impeccable
+
+![Design audit example for keyboard controls in the desktop and mobile TradingHub tabs](docs/previews/impeccable-preview.webp)
+
+### TradingHub
+
+Open `docs/demo/index.html` from a local clone or extracted copy to try the offline TradingHub demo. In the sidebar, hover over a peer tab to preview its highlight, move the pointer away to restore the selected tab, then click a tab to change the selection.
 
 ![Sidebar animation showing a hover preview, pointer exit, and a new selection](docs/previews/interaction.gif)
 
