@@ -65,17 +65,6 @@ Clone or extract this repository and open `docs/demo/index.html` from disk. The 
 
 [Demo source](docs/demo/index.html) · [Mobile preview](docs/previews/tradinghub-mobile.webp)
 
-## Publish on GitHub
-
-Create an empty GitHub repository. In the extracted folder that contains this README, run the following commands with your repository slug. Git will include both hidden marketplace directories.
-
-```sh
-git init -b main
-git add .
-git commit -m "Add Unslop and Visualplus skills"
-git remote add origin https://github.com/OWNER/REPO.git
-git push -u origin main
-```
 
 ## Attribution
 
