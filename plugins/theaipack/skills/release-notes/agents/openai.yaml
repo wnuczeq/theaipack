@@ -1,0 +1,4 @@
+interface:
+  display_name: "Release Notes"
+  short_description: "Turn verified changes into user-facing release notes"
+  default_prompt: "$theaipack:release-notes Draft user-facing notes from the requested release range."

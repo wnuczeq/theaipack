@@ -1,0 +1,4 @@
+interface:
+  display_name: "Keyboard QA"
+  short_description: "Check keyboard paths, focus, and widget behavior"
+  default_prompt: "$theaipack:keyboard-qa Check the keyboard and focus path through this interface."

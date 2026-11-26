@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt Eval"
+  short_description: "Build targeted evaluations for a prompt or agent"
+  default_prompt: "$theaipack:prompt-eval Create evaluation cases for this prompt and its expected output."

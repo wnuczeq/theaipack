@@ -1,0 +1,4 @@
+interface:
+  display_name: "FiveM HUD"
+  short_description: "Build transparent FiveM NUI HUDs with a clean bridge"
+  default_prompt: "$theaipack:fivem-hud Build a FiveM NUI HUD and keep the full-screen background transparent."

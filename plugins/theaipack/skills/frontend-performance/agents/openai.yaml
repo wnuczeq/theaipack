@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Performance"
+  short_description: "Measure and fix a specific frontend bottleneck"
+  default_prompt: "$theaipack:frontend-performance Measure the slow user interaction, then fix the largest verified cost."

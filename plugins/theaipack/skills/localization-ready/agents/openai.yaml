@@ -1,0 +1,4 @@
+interface:
+  display_name: "Localization Ready"
+  short_description: "Prepare UI strings, dates, and layouts for locales"
+  default_prompt: "$theaipack:localization-ready Prepare this UI flow for the project's supported locales."

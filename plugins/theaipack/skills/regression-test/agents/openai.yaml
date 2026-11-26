@@ -1,0 +1,4 @@
+interface:
+  display_name: "Regression Test"
+  short_description: "Add a focused test that fails for the original bug"
+  default_prompt: "$theaipack:regression-test Add a test that exercises the original failure through the normal entry point."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Tokens"
+  short_description: "Extract semantic design tokens from real components"
+  default_prompt: "$theaipack:design-tokens Extract semantic tokens from these components and verify the affected states."

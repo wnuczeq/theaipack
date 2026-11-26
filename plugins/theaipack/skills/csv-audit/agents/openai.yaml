@@ -1,0 +1,4 @@
+interface:
+  display_name: "CSV Audit"
+  short_description: "Profile CSV structure, values, and data-quality risks"
+  default_prompt: "$theaipack:csv-audit Audit this CSV for parsing errors, duplicates, and invalid fields."

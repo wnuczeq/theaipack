@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spec to Tasks"
+  short_description: "Turn rough feature notes into verifiable tasks"
+  default_prompt: "$theaipack:spec-to-tasks Turn these feature notes into tasks with verifiable acceptance criteria."

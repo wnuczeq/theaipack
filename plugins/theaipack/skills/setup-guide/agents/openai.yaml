@@ -1,0 +1,4 @@
+interface:
+  display_name: "Setup Guide"
+  short_description: "Write setup steps from working project entry points"
+  default_prompt: "$theaipack:setup-guide Write a local setup guide using this project's working entry points."

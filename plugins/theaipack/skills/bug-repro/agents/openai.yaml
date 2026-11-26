@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bug Repro"
+  short_description: "Find the smallest case for an application regression"
+  default_prompt: "$theaipack:bug-repro Find a minimal local reproduction for the reported regression."

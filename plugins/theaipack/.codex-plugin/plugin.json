@@ -1,0 +1,11 @@
+{
+  "name": "theaipack",
+  "version": "1.0.0",
+  "description": "Practical skills for writing, software development, UI quality, data review, and planning.",
+  "license": "CC-BY-4.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "The AI Pack",
+    "shortDescription": "Writing, engineering, interface, and data skills"
+  }
+}

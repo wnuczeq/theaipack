@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chart Review"
+  short_description: "Check visualizations against the data they represent"
+  default_prompt: "$theaipack:chart-review Check this chart's labels, baseline, and data encoding against the input."

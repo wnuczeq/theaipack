@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanize"
+  short_description: "Make supplied writing sound natural and intentional"
+  default_prompt: "$theaipack:humanize Rewrite the supplied passage in the author's voice."

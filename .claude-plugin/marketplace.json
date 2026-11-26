@@ -1,16 +1,26 @@
 {
   "name": "visualplus-skills",
   "owner": {
-    "name": "Unslop + Visualplus maintainers"
+    "name": "The AI Pack maintainers"
   },
   "metadata": {
-    "description": "Design and motion skills for polishing existing interfaces."
+    "description": "English-language skills for writing, engineering, data, and frontend design."
   },
   "plugins": [
+    {
+      "name": "theaipack",
+      "source": "./plugins/theaipack",
+      "description": "Writing, engineering, UI, data, and planning skills, including Humanize."
+    },
     {
       "name": "unslop-visualplus",
       "source": "./plugins/unslop-visualplus",
       "description": "Unslop for UI cleanup and Visualplus for gradients, motion, and control states."
+    },
+    {
+      "name": "impeccable",
+      "source": "./plugins/impeccable/claude",
+      "description": "Paul Bakaus's frontend design skill with playbooks for critique, audits, and polish."
     }
   ]
 }

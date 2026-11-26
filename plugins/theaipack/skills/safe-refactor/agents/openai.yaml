@@ -1,0 +1,4 @@
+interface:
+  display_name: "Safe Refactor"
+  short_description: "Refactor code while preserving observable behavior"
+  default_prompt: "$theaipack:safe-refactor Simplify this implementation while preserving behavior for its existing callers."

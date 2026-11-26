@@ -1,0 +1,4 @@
+interface:
+  display_name: "API Contract Review"
+  short_description: "Review compatibility across an API or schema change"
+  default_prompt: "$theaipack:api-contract-review Review this API change against the behavior existing clients rely on."

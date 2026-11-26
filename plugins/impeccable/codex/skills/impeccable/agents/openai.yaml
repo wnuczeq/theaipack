@@ -1,0 +1,5 @@
+# Adapted for The AI Pack marketplace by qualifying the picker prompt.
+interface:
+  display_name: "Impeccable"
+  short_description: "Frontend design, critique, audit, and polish"
+  default_prompt: "$impeccable:impeccable Audit this interface and prioritize the fixes that matter."

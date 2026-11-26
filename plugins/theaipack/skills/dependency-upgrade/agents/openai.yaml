@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dependency Upgrade"
+  short_description: "Upgrade a dependency with a scoped lockfile diff"
+  default_prompt: "$theaipack:dependency-upgrade Update the named dependency and verify the affected build and runtime paths."

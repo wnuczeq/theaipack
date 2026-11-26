@@ -1,0 +1,12 @@
+{
+  "name": "impeccable",
+  "version": "4.11.1",
+  "description": "Paul Bakaus's frontend design skill with 24 commands for design, critique, audit, polish, motion, and more.",
+  "license": "Apache-2.0",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Impeccable",
+    "shortDescription": "Frontend design, critique, audit, and polish",
+    "category": "Design"
+  }
+}
